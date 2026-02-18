@@ -3,8 +3,32 @@
   "WorkspaceRootPath": "C:\\Explore\\DemoProject\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{91631830-3A65-4D66-80A4-687F19CA3245}|DemoEP\\DemoEP\\DemoEP.csproj|c:\\explore\\demoproject\\demoep\\demoep\\readme_headless_api.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|",
+      "RelativeMoniker": "D:0:0:{91631830-3A65-4D66-80A4-687F19CA3245}|DemoEP\\DemoEP\\DemoEP.csproj|solutionrelative:demoep\\demoep\\readme_headless_api.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91631830-3A65-4D66-80A4-687F19CA3245}|DemoEP\\DemoEP\\DemoEP.csproj|c:\\explore\\demoproject\\demoep\\demoep\\api_testing_guide.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|",
+      "RelativeMoniker": "D:0:0:{91631830-3A65-4D66-80A4-687F19CA3245}|DemoEP\\DemoEP\\DemoEP.csproj|solutionrelative:demoep\\demoep\\api_testing_guide.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91631830-3A65-4D66-80A4-687F19CA3245}|DemoEP\\DemoEP\\DemoEP.csproj|c:\\explore\\demoproject\\demoep\\demoep\\setup_summary.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|",
+      "RelativeMoniker": "D:0:0:{91631830-3A65-4D66-80A4-687F19CA3245}|DemoEP\\DemoEP\\DemoEP.csproj|solutionrelative:demoep\\demoep\\setup_summary.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91631830-3A65-4D66-80A4-687F19CA3245}|DemoEP\\DemoEP\\DemoEP.csproj|c:\\explore\\demoproject\\demoep\\demoep\\headless_api_setup_guide.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{91631830-3A65-4D66-80A4-687F19CA3245}|DemoEP\\DemoEP\\DemoEP.csproj|solutionrelative:demoep\\demoep\\headless_api_setup_guide.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{91631830-3A65-4D66-80A4-687F19CA3245}|DemoEP\\DemoEP\\DemoEP.csproj|c:\\explore\\demoproject\\demoep\\demoep\\demoep.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{91631830-3A65-4D66-80A4-687F19CA3245}|DemoEP\\DemoEP\\DemoEP.csproj|solutionrelative:demoep\\demoep\\demoep.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91631830-3A65-4D66-80A4-687F19CA3245}|DemoEP\\DemoEP\\DemoEP.csproj|c:\\explore\\demoproject\\demoep\\demoep\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{91631830-3A65-4D66-80A4-687F19CA3245}|DemoEP\\DemoEP\\DemoEP.csproj|solutionrelative:demoep\\demoep\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91631830-3A65-4D66-80A4-687F19CA3245}|DemoEP\\DemoEP\\DemoEP.csproj|c:\\explore\\demoproject\\demoep\\demoep\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91631830-3A65-4D66-80A4-687F19CA3245}|DemoEP\\DemoEP\\DemoEP.csproj|solutionrelative:demoep\\demoep\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -23,12 +47,90 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "DemoEP",
+              "Title": "README_HEADLESS_API.md",
+              "DocumentMoniker": "C:\\Explore\\DemoProject\\DemoEP\\DemoEP\\README_HEADLESS_API.md",
+              "RelativeDocumentMoniker": "DemoEP\\DemoEP\\README_HEADLESS_API.md",
+              "ToolTip": "C:\\Explore\\DemoProject\\DemoEP\\DemoEP\\README_HEADLESS_API.md",
+              "RelativeToolTip": "DemoEP\\DemoEP\\README_HEADLESS_API.md",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAI8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-02-18T09:33:44.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SETUP_SUMMARY.md",
+              "DocumentMoniker": "C:\\Explore\\DemoProject\\DemoEP\\DemoEP\\SETUP_SUMMARY.md",
+              "RelativeDocumentMoniker": "DemoEP\\DemoEP\\SETUP_SUMMARY.md",
+              "ToolTip": "C:\\Explore\\DemoProject\\DemoEP\\DemoEP\\SETUP_SUMMARY.md",
+              "RelativeToolTip": "DemoEP\\DemoEP\\SETUP_SUMMARY.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-02-18T09:33:06.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "API_TESTING_GUIDE.md",
+              "DocumentMoniker": "C:\\Explore\\DemoProject\\DemoEP\\DemoEP\\API_TESTING_GUIDE.md",
+              "RelativeDocumentMoniker": "DemoEP\\DemoEP\\API_TESTING_GUIDE.md",
+              "ToolTip": "C:\\Explore\\DemoProject\\DemoEP\\DemoEP\\API_TESTING_GUIDE.md",
+              "RelativeToolTip": "DemoEP\\DemoEP\\API_TESTING_GUIDE.md",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAD8AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-02-18T09:27:59.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Explore\\DemoProject\\DemoEP\\DemoEP\\appsettings.json",
+              "RelativeDocumentMoniker": "DemoEP\\DemoEP\\appsettings.json",
+              "ToolTip": "C:\\Explore\\DemoProject\\DemoEP\\DemoEP\\appsettings.json",
+              "RelativeToolTip": "DemoEP\\DemoEP\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-18T09:27:22.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\Explore\\DemoProject\\DemoEP\\DemoEP\\Startup.cs",
+              "RelativeDocumentMoniker": "DemoEP\\DemoEP\\Startup.cs",
+              "ToolTip": "C:\\Explore\\DemoProject\\DemoEP\\DemoEP\\Startup.cs",
+              "RelativeToolTip": "DemoEP\\DemoEP\\Startup.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAjwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T09:27:00.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HEADLESS_API_SETUP_GUIDE.md",
+              "DocumentMoniker": "C:\\Explore\\DemoProject\\DemoEP\\DemoEP\\HEADLESS_API_SETUP_GUIDE.md",
+              "RelativeDocumentMoniker": "DemoEP\\DemoEP\\HEADLESS_API_SETUP_GUIDE.md",
+              "ToolTip": "C:\\Explore\\DemoProject\\DemoEP\\DemoEP\\HEADLESS_API_SETUP_GUIDE.md",
+              "RelativeToolTip": "DemoEP\\DemoEP\\HEADLESS_API_SETUP_GUIDE.md",
+              "ViewState": "AgIAAJQDAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-02-18T09:23:20.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DemoEP.csproj",
               "DocumentMoniker": "C:\\Explore\\DemoProject\\DemoEP\\DemoEP\\DemoEP.csproj",
               "RelativeDocumentMoniker": "DemoEP\\DemoEP\\DemoEP.csproj",
               "ToolTip": "C:\\Explore\\DemoProject\\DemoEP\\DemoEP\\DemoEP.csproj",
               "RelativeToolTip": "DemoEP\\DemoEP\\DemoEP.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
               "WhenOpened": "2026-02-18T09:06:15.628Z",
               "EditorCaption": ""
